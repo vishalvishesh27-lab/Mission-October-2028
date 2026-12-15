@@ -1,2 +1,2 @@
 print("Hello, World!")
-print("Day 0 - Mission October 2028")
+print("I am learning GitHub today")
