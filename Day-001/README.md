@@ -2,9 +2,6 @@
 
 ## Mission October 2028
 
-Course: CodeWithHarry
-Status: Learning Pending
-
 ## Learning Targets
 
 - Introduction to Python
